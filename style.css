@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 14px;
+  background: #050505;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 520px;
+  margin: auto;
+  padding: 12px;
+  background: linear-gradient(145deg,#171717,#050505);
+  border: 2px solid #a90000;
+  border-radius: 18px;
+  box-shadow: 0 0 25px #ff101055;
+}
+
+header {
+  text-align: center;
+  padding: 18px 5px;
+  border-bottom: 2px solid red;
+}
+
+.crown {
+  color: red;
+  font-size: 36px;
+}
+
+h1 {
+  font-size: 25px;
+  font-style: italic;
+  margin: 5px;
+  text-shadow: 0 0 12px red;
+}
+
+h1 b, h2, h3 {
+  color: #ff2929;
+}
+
+header p {
+  letter-spacing: 4px;
+  font-size: 10px;
+  color: #aaa;
+}
+
+.ready {
+  color: #5cff65;
+  font-weight: bold;
+}
+
+section {
+  margin: 14px 0;
+  padding: 14px;
+  background: #101010;
+  border: 1px solid #ed1717;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #ff000022;
+}
+
+section h2 {
+  font-size: 17px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #7c1717;
+}
+
+section h3 {
+  font-size: 14px;
+}
+
+section label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 12px;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: red;
+}
+
+input[type="range"] {
+  accent-color: red;
+  width: 48%;
+}
+
+select, button {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  color: white;
+  background: #191919;
+  border: 1px solid red;
+  border-radius: 8px;
+}
+
+button {
+  font-weight: bold;
+  box-shadow: 0 0 9px #ff000044;
+}
+
+footer {
+  text-align: center;
+  padding: 18px;
+  color: #aaa;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+footer h2 {
+  color: red;
+  letter-spacing: 2px;
+}
